@@ -1,0 +1,23 @@
+```
+import random
+
+# Generate 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Flip a coin 20 times
+coin_flips = [random.choice(["Heads", "Tails"]) for _ in range(20)]
+print(coin_flips)
+
+# Generate a random password of length 12
+chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*"
+password = "".join(random.choices(chars, k=12))
+print(password)
+
+# Shuffle a deck of cards
+suits = ['Hearts', 'Diamonds', 'Clubs', 'Spades']
+ranks = ['2', '3', '4', '5', '6', '7', '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
+deck = [(rank, suit) for rank in ranks for suit in suits]
+random.shuffle(deck)
+print(deck)
+```
